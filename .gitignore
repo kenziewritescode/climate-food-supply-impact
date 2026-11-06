@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data stays local: track the folder structure only (via .gitkeep), not the contents
+raw_data/**
+processed_data/**
+!raw_data/**/
+!processed_data/**/
+!**/.gitkeep
