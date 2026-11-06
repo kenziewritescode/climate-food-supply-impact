@@ -11,9 +11,6 @@ Within `raw_data`, the folders are suffixed with the date of data retrieval.
 ```text
 climate-food-supply-impact/
 ├── outputs/
-│   ├── 01_clean_faostat_crops.ipynb
-│   ├── 02_basic_explore.ipynb
-│   └── 03_basic_load_clean.ipynb
 ├── output/
 ├── processed_data/
 ├── raw_data/
