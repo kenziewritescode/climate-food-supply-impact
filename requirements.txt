@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+xarray
+netCDF4
+rasterio
+geopandas
+regionmask
+ipykernel
